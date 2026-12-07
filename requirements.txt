@@ -1,0 +1,2 @@
+pydantic-ai[groq]
+python-dotenv
