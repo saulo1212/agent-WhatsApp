@@ -1,2 +1,5 @@
 pydantic-ai[groq]
 python-dotenv
+fastapi
+uvicorn
+httpx
